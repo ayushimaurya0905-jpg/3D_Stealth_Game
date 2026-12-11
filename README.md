@@ -87,3 +87,22 @@ A starter codebase (noise system, player controller, guard AI, security camera, 
 * A game that can be completed using audio alone
 * A clean GitHub repository with this `README.md`, short project notes (tools used, what broke, what you learned), and playtest notes from at least 3 testers
 * A 2-minute demo video
+
+
+
+
+Preferred Track: Gameplay & AI
+
+I would like to contribute to the Gameplay & AI track of The Silent Heist.
+
+My plan is to work on the core gameplay mechanics, including:
+
+- Implementing player movement and controls.
+- Developing guard patrol behaviour.
+- Implementing enemy detection and chasing mechanics.
+- Using Unity NavMesh for guard navigation.
+- Creating sound-based distraction mechanics to support stealth gameplay.
+
+I plan to use C# and Unity to develop these features.
+
+Through this project, I aim to improve my programming skills, understand basic game AI, and gain practical experience in developing interactive gameplay systems.
