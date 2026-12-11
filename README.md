@@ -99,11 +99,21 @@ I would like to contribute to the 3D environment and level design of The Silent 
 
 ### how I plan to build it?
 
-I have experience with cad software and architectural spatial planning so I would like to further extend this 2-D knowledge to build something in 3-d for the very first time. 
+I have experience with cad software and architectural spatial planning so I would like to further extend this 2-D knowledge to build something in 3-D for the very first time. 
 
 My main focus will be on:
 * Architectural space planning.
-* 3D environment modelling.
+* 3-D environment modelling.
 * Modular assets.
 * Materials and lighting.
-* Unity integration.
+
+
+I plan to explore unity's probuilder for basic environment construction and blender for 3-D modelling.
+
+## My learning goals
+
+I would like to get experience of 3d modeling and working in blender through this project.
+
+since this is my first experience with 3D game environment creation, I am open to learning from the maintainers
+
+that's all thankyou!! 😀
