@@ -87,3 +87,33 @@ A starter codebase (noise system, player controller, guard AI, security camera, 
 * A game that can be completed using audio alone
 * A clean GitHub repository with this `README.md`, short project notes (tools used, what broke, what you learned), and playtest notes from at least 3 testers
 * A 2-minute demo video
+
+
+## My plan
+
+### Track:
+Level and visual design
+
+### What I plan to build:
+I would like to contribute to the 3D environment and level design of The Silent Heist.I aim to work on a small environment section such as walls, doors, corridors and hiding-place structure etc. 
+
+### how I plan to build it?
+
+I have experience with cad software and architectural spatial planning so I would like to further extend this 2-D knowledge to build something in 3-D for the very first time. 
+
+My main focus will be on:
+* Architectural space planning.
+* 3-D environment modelling.
+* Modular assets.
+* Materials and lighting.
+
+
+I plan to explore unity's probuilder for basic environment construction and blender for 3-D modelling.
+
+## My learning goals
+
+I would like to get experience of 3d modeling and working in blender through this project.
+
+since this is my first experience with 3D game environment creation, I am open to learning from the maintainers
+
+that's all thankyou!! 😀
