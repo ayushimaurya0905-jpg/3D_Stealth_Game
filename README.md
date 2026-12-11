@@ -53,17 +53,6 @@ Headphones are required: stereo sound is how you tell left from right.
 * **Week 3: Cameras, Objective and Polish.** Add sweeping security cameras with audio cues, the object pickup and the exit, voice narration and room announcements, and the audio ping. Upgrade to a spatial audio plugin and polish visuals.
 * **Week 4: Testing, Stretch and Demo.** Playtest with at least 3 people, including blind or low-vision players if possible and "eyes closed" testers otherwise. Tune difficulty, fix edge cases, build the game, and record a 2-minute demo video. (Optional stretch: a high-contrast visual mode for low-vision players, difficulty settings, or an extra room.)
 
-## Contributor Tracks
-
-Pick the track you want to own. You can mix tracks if you want, but tell us in your initial plan.
-
-* **Gameplay and AI (C#):** guard behaviour, hiding, throwing, cameras, win and lose flow.
-* **Audio Design:** footsteps, hums, chimes, tones, voice lines, and mixing so every cue is clear and distinct.
-* **Level and Visual Design:** room layouts, lighting, materials, models and animation (Blender, Mixamo, URP).
-* **Accessibility and Testing:** playtest sessions, feedback notes, difficulty tuning, menus that work by audio alone.
-
-A starter codebase (noise system, player controller, guard AI, security camera, hiding spot and more) is already in `main`. Read it first, understand it, then extend it.
-
 ## How to Get Started and Contribute
 
 1. **Fork** this repository to your own GitHub account.
