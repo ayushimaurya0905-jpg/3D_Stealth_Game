@@ -100,6 +100,7 @@ I would like to contribute to the 3D environment and level design of The Silent 
 ### how I plan to build it?
 
 I have experience with cad software and architectural spatial planning so I would like to further extend this 2-D knowledge to build something in 3-d for the very first time. 
+
 My main focus will be on:
 * Architectural space planning.
 * 3D environment modelling.
