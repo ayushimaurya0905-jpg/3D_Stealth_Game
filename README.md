@@ -76,3 +76,10 @@ Headphones are required: stereo sound is how you tell left from right.
 * A game that can be completed using audio alone
 * A clean GitHub repository with this `README.md`, short project notes (tools used, what broke, what you learned), and playtest notes from at least 3 testers
 * A 2-minute demo video
+
+
+---
+
+### Contributor Plan — Devendra Sahu (`devendrasahu236`)
+
+I will build the full basic 3-room stealth game in Unity 6 LTS using 3D spatialized audio cues for guard footsteps, sweeping security cameras, hiding spots, and distraction throws so the entire heist can be completed without looking at the screen. I will follow the 4-week roadmap to test the basic game and fix the bugs while progressing.
