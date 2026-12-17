@@ -53,12 +53,7 @@ Headphones are required: stereo sound is how you tell left from right.
 * **Week 3: Cameras, Objective and Polish.** Add sweeping security cameras with audio cues, the object pickup and the exit, voice narration and room announcements, and the audio ping. Upgrade to a spatial audio plugin and polish visuals.
 * **Week 4: Testing, Stretch and Demo.** Playtest with at least 3 people, including blind or low-vision players if possible and "eyes closed" testers otherwise. Tune difficulty, fix edge cases, build the game, and record a 2-minute demo video. (Optional stretch: a high-contrast visual mode for low-vision players, difficulty settings, or an extra room.)
 
-## How to Get Started and Contribute
-
-1. **Fork** this repository to your own GitHub account.
-2. Open an initial **Pull Request (PR)** against `main` containing just a `README.md` with your brief plan: which track you want, what you will build, and how. It does not need to be final yet.
-3. Once your initial PR is submitted, a separate branch named after your GitHub username will be created in this repository, and your PR will be redirected to that branch.
-4. For all subsequent work, submit PRs targeting **your own branch** (not `main`) with small, clear commits.
+## Figuring out the repository
 
 ### Working with Unity and Git
 
