@@ -76,3 +76,25 @@ Headphones are required: stereo sound is how you tell left from right.
 * A game that can be completed using audio alone
 * A clean GitHub repository with this `README.md`, short project notes (tools used, what broke, what you learned), and playtest notes from at least 3 testers
 * A 2-minute demo video
+
+
+
+
+## Initial Plan — SPSR300407
+
+**Track:** Unity 6 LTS (URP) + C# — Accessibility-First 3D Audio Stealth (`The Silent Heist`)
+
+### What I Will Build
+I will build the core audio-first stealth loop across the three rooms so the game can be completed using headphones and sound cues alone:
+1. **Room 1: The Guard Hall** — Patrolling NavMesh guards with 3D spatial footsteps, shared noise radius detection (crouch/walk/sprint and thrown distractions with `Space`), and hiding spots (`F`) marked by a soft chime.
+2. **Room 2: The Vault** — Sweeping security cameras with hum/whirr spatial audio, rising lock-on warning beeps, and target object pickup (`E`).
+3. **Room 3: The Escape** — Exit trigger while carrying the object, goal-direction audio ping (`N`), and quick restart (`R`).
+
+### How I Will Build It
+- **Engine & Tools:** Unity 6 LTS (matching `ProjectSettings/ProjectVersion.txt`), C#, Unity AI Navigation (NavMesh), Unity 3D spatial audio, GitHub Desktop, and Git LFS.
+- **Workflow & Repo Hygiene:** Keep my work in prefabs or under `Assets/_Project/Scenes/SPSR300407/`, leave `.meta` files intact, exclude `Library/`, `Temp/`, and `Logs/`, and submit small feature PRs to my `SPSR300407` branch once created.
+- **Milestones:**
+  1. Block out the three rooms and wire player movement, crouch/walk/sprint, and footstep audio.
+  2. Add NavMesh guard patrols, the shared noise system, hiding spots, and alert/chase states.
+  3. Add sweeping security cameras, object pickup, escape trigger, and audio-direction ping (`N`).
+  4. Run playtests with at least 3 testers (eyes-closed with headphones), document fixes and asset licenses in `CREDITS.md`, build the Windows executable, and record a 2-minute demo video.
