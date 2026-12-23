@@ -14,5 +14,9 @@ public static class AudioUtil
         s.maxDistance = maxDistance;
         s.dopplerLevel = 0f;
         s.spread = 0f;
+
+        // Uses the project's spatializer plugin (Steam Audio, set up in Week 3) for head-related
+        // filtering: front/back and height cues. If no spatializer plugin is selected this does nothing.
+        s.spatialize = true;
     }
 }
