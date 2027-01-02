@@ -76,3 +76,22 @@ Headphones are required: stereo sound is how you tell left from right.
 * A game that can be completed using audio alone
 * A clean GitHub repository with this `README.md`, short project notes (tools used, what broke, what you learned), and playtest notes from at least 3 testers
 * A 2-minute demo video
+
+
+---
+
+## My Plan (`devendrasahu236`) - Devendra Sahu
+
+### Scope:
+Full basic game (Audio, Gameplay & AI, and Level flow)
+
+### What I plan to build:
+My plan is to build the full three-room heist loop (Guard Hall, Vault, and Escape) so the entire mission can be beaten using only stereo audio. Instead of relying on visuals, players will track nearby guards by their footsteps, slip past sweeping cameras by listening to their motor hums, find safe spots via soft chimes, and throw objects to lure guards away
+
+### How I plan to build it:
+I am following the 4-week roadmap.
+I'll mainly focus on:
+-Setting up clear 3D spatial audio for footsteps, camera sweeps, hiding chimes, and N-key goal pings.
+-Coding player movement (WASD + Q/E turning, crouch/sprint) and throwable distraction objects.
+-Connecting a radius-based noise system to a 3-state NavMesh guard AI (Patrol, Investigate, Alert).
+-Doing eyes-closed playtests with 3 testers to fine-tune volume falloff and difficulty.
